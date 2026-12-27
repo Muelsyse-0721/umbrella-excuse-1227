@@ -3,9 +3,10 @@
 import os
 
 LINE = (
-    "You aimed me into the gust at 45 degrees, sprinted for the bus "
-    "in dress shoes, and expected eight six-dollar ribs to out-argue "
-    "physics, so I took the puddle and kept my dignity."
+    "You aimed me into the gust at 45 degrees, sprinted in dress "
+    "shoes, late for an interview, and expected eight six-dollar "
+    "ribs to out-argue "
+    "physics, so I folded into the puddle and kept my dignity."
 )
 
 
